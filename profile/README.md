@@ -10,7 +10,7 @@
   <a href="https://twitter.com/mattbeechey"><img alt="X" src="https://img.shields.io/badge/@mattbeechey-191713?style=flat-square&logo=x&logoColor=white"></a>
 </p>
 
-I like building things end to end, from AI agents and Android apps down to circuit boards and firmware. By day I'm an AI engineer at [TransHumanity](https://transhumanity.ai). Here's what I've been making lately.
+I like building things end to end, from AI agents and Android apps down to circuit boards and firmware. By day I'm the Lead AI engineer at [Carnelian](https://carneliantech.ai). Here's what I've been making lately.
 
 ## Building
 
